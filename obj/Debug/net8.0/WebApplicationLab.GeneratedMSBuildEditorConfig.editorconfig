@@ -18,6 +18,50 @@ build_property.GenerateRazorMetadataSourceChecksumAttributes =
 build_property.MSBuildProjectDirectory = C:\Users\MrCein\Documents\My Web Sites\asp_net_lab\WebApplicationPonushkin\WebApplicationLab
 build_property._RazorSourceGeneratorDebug = 
 
+[C:/Users/MrCein/Documents/My Web Sites/asp_net_lab/WebApplicationPonushkin/WebApplicationLab/Views/Account/ChangePassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxDaGFuZ2VQYXNzd29yZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/MrCein/Documents/My Web Sites/asp_net_lab/WebApplicationPonushkin/WebApplicationLab/Views/Account/ForgotPassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxGb3Jnb3RQYXNzd29yZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/MrCein/Documents/My Web Sites/asp_net_lab/WebApplicationPonushkin/WebApplicationLab/Views/Account/ForgotPasswordConfirmation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxGb3Jnb3RQYXNzd29yZENvbmZpcm1hdGlvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/MrCein/Documents/My Web Sites/asp_net_lab/WebApplicationPonushkin/WebApplicationLab/Views/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/MrCein/Documents/My Web Sites/asp_net_lab/WebApplicationPonushkin/WebApplicationLab/Views/Account/Profile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxQcm9maWxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/MrCein/Documents/My Web Sites/asp_net_lab/WebApplicationPonushkin/WebApplicationLab/Views/Account/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/MrCein/Documents/My Web Sites/asp_net_lab/WebApplicationPonushkin/WebApplicationLab/Views/Account/ResetPassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxSZXNldFBhc3N3b3JkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/MrCein/Documents/My Web Sites/asp_net_lab/WebApplicationPonushkin/WebApplicationLab/Views/Account/ResetPasswordConfirmation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxSZXNldFBhc3N3b3JkQ29uZmlybWF0aW9uLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/MrCein/Documents/My Web Sites/asp_net_lab/WebApplicationPonushkin/WebApplicationLab/Views/Account/_LoginPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxfTG9naW5QYXJ0aWFsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/MrCein/Documents/My Web Sites/asp_net_lab/WebApplicationPonushkin/WebApplicationLab/Views/Admin/ManageRoles.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cTWFuYWdlUm9sZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/MrCein/Documents/My Web Sites/asp_net_lab/WebApplicationPonushkin/WebApplicationLab/Views/Admin/Users.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cVXNlcnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
 [C:/Users/MrCein/Documents/My Web Sites/asp_net_lab/WebApplicationPonushkin/WebApplicationLab/Views/Categories/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2F0ZWdvcmllc1xDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
@@ -88,6 +132,10 @@ build_metadata.AdditionalFiles.CssScope =
 
 [C:/Users/MrCein/Documents/My Web Sites/asp_net_lab/WebApplicationPonushkin/WebApplicationLab/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/MrCein/Documents/My Web Sites/asp_net_lab/WebApplicationPonushkin/WebApplicationLab/Views/Shared/_LoginPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Mb2dpblBhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/MrCein/Documents/My Web Sites/asp_net_lab/WebApplicationPonushkin/WebApplicationLab/Views/Shared/_ValidationScriptsPartial.cshtml]

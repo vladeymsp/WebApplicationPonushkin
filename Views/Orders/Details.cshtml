@@ -1,5 +1,37 @@
-﻿@*
-    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
-*@
-@{
-}
+﻿@model WebApplicationLab.Domain.Entities.Order
+
+<h2>Деталі замовлення #@Model.Id</h2>
+
+<div class="card mb-3">
+    <div class="card-body">
+        <h5 class="card-title">Замовлення #@Model.Id</h5>
+        <p class="card-text"><strong>Користувач:</strong> @Model.User?.Name</p>
+        <p class="card-text"><strong>Дата:</strong> @Model.OrderDate.ToShortDateString()</p>
+        <p class="card-text"><strong>Сума:</strong> @Model.TotalAmount</p>
+    </div>
+</div>
+
+<h3>Товари у замовленні</h3>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Товар</th>
+            <th>Кількість</th>
+            <th>Ціна за одиницю</th>
+            <th>Сума</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.OrderItems)
+        {
+            <tr>
+                <td>@item.Product?.Name</td>
+                <td>@item.Quantity</td>
+                <td>@item.UnitPrice</td>
+                <td>@(item.Quantity * item.UnitPrice)</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a asp-action="Index" class="btn btn-secondary mt-3">Назад до списку</a>

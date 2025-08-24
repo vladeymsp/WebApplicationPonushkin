@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.AspNetCore.Identity.UI.UIFrameworkAttribute("Bootstrap5")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("WebApplicationLab")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+59ceabbca586f5a31359d01580a1af0c4abead58")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+982bcde424ea26a09f48eaac2d24166fb00afc3d")]
 [assembly: System.Reflection.AssemblyProductAttribute("WebApplicationLab")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WebApplicationLab")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

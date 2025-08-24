@@ -1,5 +1,31 @@
-﻿@*
-    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
-*@
-@{
-}
+﻿@model IEnumerable<WebApplicationLab.Domain.Entities.Order>
+
+<h2>Список замовлень</h2>
+
+<a asp-action="Create" class="btn btn-primary mb-3">Створити замовлення</a>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Користувач</th>
+            <th>Дата</th>
+            <th>Сума</th>
+            <th>Дії</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var order in Model)
+        {
+            <tr>
+                <td>@order.Id</td>
+                <td>@order.User?.Name</td>
+                <td>@order.OrderDate.ToShortDateString()</td>
+                <td>@order.TotalAmount</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@order.Id" class="btn btn-info btn-sm">Деталі</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
